@@ -279,3 +279,76 @@
 @media (max-width: 420px) {
   .brand-copy strong { font-size: .81rem; }
 }
+
+
+/* =========================================================
+   FAQ BLOCK — Preguntas frecuentes SEO en especialidades
+   ========================================================= */
+.faq-block {
+  margin-top: 44px;
+  padding-top: 34px;
+  border-top: 1px solid var(--line);
+}
+.faq-block h3 {
+  margin: 0 0 20px;
+  font-family: Georgia, 'Times New Roman', serif;
+  color: var(--navy);
+  font-weight: 500;
+  font-size: clamp(1.5rem, 2.5vw, 2.05rem);
+  letter-spacing: -.03em;
+  line-height: 1.15;
+}
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.faq-item {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+  transition: border-color .22s ease, background-color .22s ease;
+}
+.faq-item[open] {
+  background: #f7faff;
+  border-color: rgba(37, 99, 185, .32);
+}
+.faq-item summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 18px 20px;
+  font-weight: 650;
+  color: var(--navy);
+  font-size: .97rem;
+  line-height: 1.45;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+.faq-item summary::after {
+  content: '+';
+  flex: 0 0 auto;
+  color: #2563b9;
+  font-size: 1.35rem;
+  font-weight: 400;
+  line-height: 1;
+}
+.faq-item[open] summary::after {
+  content: '−';
+}
+.faq-item p {
+  margin: 0;
+  padding: 0 20px 18px;
+  color: var(--muted);
+  font-size: .94rem;
+  line-height: 1.65;
+}
+@media (max-width: 720px) {
+  .faq-block { margin-top: 32px; padding-top: 26px; }
+  .faq-item summary { padding: 15px 16px; font-size: .93rem; }
+  .faq-item p { padding: 0 16px 15px; font-size: .9rem; }
+}
