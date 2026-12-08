@@ -221,7 +221,7 @@ export class SpecialtyComponent {
   }
 
   private updateSeoTags(slug: string, specialty: Specialty): void {
-    const canonicalUrl = `https://estudiojuridicobsas.com.ar/areas/${slug}`;
+    const canonicalUrl = `https://lorenacordobaabogada.com.ar/especialidades/${slug}`;
 
     this.titleService.setTitle(specialty.seoTitle);
     this.metaService.updateTag({ name: 'description', content: specialty.seoDescription });
